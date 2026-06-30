@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Klivio — La plateforme de formations en ligne pour votre développement personnel. Parler en public, gérer le stress, leadership et bien plus.">
+    <title>Klivio — L'allié de votre progression</title>
+    <link rel="stylesheet" href="statiquetail.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="bg-gray-950 text-gray-100 font-montserrat">
+
+<header class="bg-gray-900 border-b border-gray-800 sticky top-0 z-50">
+    <nav class="max-w-7xl mx-auto flex items-center gap-6 px-6 h-20">
+        <img src="ressources/logo.png" alt="Logo Klivio" class="h-8 shrink-0">
+        <a href="#formations" class="formation text-gray-300 text-sm font-medium hover:text-emerald-400 transition-colors whitespace-nowrap">Les formations</a>
+        <div class="search-wrapper flex-1 max-w-xs">
+            <label for="recherche" class="sr-only">Rechercher une formation</label>
+            <input type="search" id="recherche" placeholder="Rechercher..." aria-label="Rechercher une formation"
+                class="w-full px-4 py-2 rounded-lg bg-gray-800 border border-gray-700 text-gray-200 placeholder-gray-500 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:border-transparent transition">
+        </div>
+        <div class="ml-auto flex gap-3 shrink-0">
+            <button class="Connexion px-5 py-2 rounded-lg bg-gray-800 text-gray-200 text-sm font-medium border border-gray-700 hover:bg-gray-700 transition">Connexion</button>
+            <button class="inscription px-5 py-2 rounded-lg text-sm font-semibold bg-gradient-to-r from-emerald-500 to-cyan-500 text-white hover:from-emerald-400 hover:to-cyan-400 transition shadow-lg">Inscription</button>
+        </div>
+    </nav>
+</header>
+
+<main>
+
+    <div class="image relative h-[500px] flex flex-col items-center justify-center text-center px-6 overflow-hidden"
+         style="background: linear-gradient(135deg, rgba(16,185,129,0.85) 0%, rgba(6,182,212,0.85) 100%), url('ressources/bg-header.png') center/cover no-repeat;">
+        <div class="absolute inset-0 bg-gradient-to-b from-gray-950/20 to-gray-950/60"></div>
+        <div class="relative z-10">
+            <h1 class="h1 text-4xl md:text-5xl font-bold text-white drop-shadow-lg tracking-wide max-w-4xl">
+                KLIVIO, L'ALLIÉ DE VOTRE PROGRESSION
+            </h1>
+            <p class="pl mt-5 text-lg text-white/90 tracking-widest font-medium max-w-2xl">
+                LES MEILLEURES FORMATIONS SUR LE DÉVELOPPEMENT PERSONNEL
+            </p>
+            <button class="Ensavoirplus mt-8 px-8 py-3 rounded-full bg-white text-gray-900 font-semibold text-sm shadow-xl hover:bg-gray-100 transition-all hover:scale-105">
+                En savoir plus
+            </button>
+        </div>
+    </div>
+
+    <section id="formations" class="carte py-16 px-6 md:px-16 bg-gray-950">
+        <h2 class="text-2xl font-bold text-white mb-10">Les formations populaires</h2>
+
+        <div class="firstcolumn grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            <div class="class1 bg-gray-900 rounded-2xl overflow-hidden border border-gray-800 hover:border-emerald-500/50 transition-all hover:shadow-xl hover:shadow-emerald-900/20 group">
+                <div class="img-wrapper relative">
+                    <img class="img w-full h-44 object-cover group-hover:scale-105 transition-transform duration-300" src="ressources/img-course.png" alt="Formation Parler en public">
+                    <div class="price-badge absolute bottom-3 right-3 bg-gray-950/90 text-white text-xs font-bold px-3 py-1.5 rounded-full flex items-center gap-2 backdrop-blur-sm">
+                        15,99 € <span class="text-gray-500 line-through font-normal">60 €</span>
+                    </div>
+                </div>
+                <div class="p-4">
+                    <h3 class="font-bold text-white text-base mb-1">Parler en public</h3>
+                    <p class="text-gray-400 text-xs mb-2">Sonia Lefèvre | Coach prise de parole</p>
+                    <div class="stars flex gap-0.5 mb-2" aria-label="Note : 5 étoiles sur 5">
+                        <i class="fa-solid fa-star text-amber-400 text-xs" aria-hidden="true"></i>
+                        <i class="fa-solid fa-star text-amber-400 text-xs" aria-hidden="true"></i>
+                        <i class="fa-solid fa-star text-amber-400 text-xs" aria-hidden="true"></i>
+                        <i class="fa-solid fa-star text-amber-400 text-xs" aria-hidden="true"></i>
+                        <i class="fa-solid fa-star text-amber-400 text-xs" aria-hidden="true"></i>
+                    </div>
+                    <p class="text-gray-400 text-xs leading-relaxed">Gagnez en aisance et captez votre auditoire</p>
+                </div>
+            </div>
+
+            <div class="class1 bg-gray-900 rounded-2xl overflow-hidden border border-gray-800 hover:border-emerald-500/50 transition-all hover:shadow-xl hover:shadow-emerald-900/20 group">
+                <div class="img-wrapper relative">
+                    <img class="img w-full h-44 object-cover group-hover:scale-105 transition-transform duration-300" src="ressources/img-course.png" alt="Formation Gérer le stress">
+                    <div class="price-badge absolute bottom-3 right-3 bg-gray-950/90 text-white text-xs font-bold px-3 py-1.5 rounded-full flex items-center gap-2 backdrop-blur-sm">
+                        15,99 € <span class="text-gray-500 line-through font-normal">60 €</span>
+                    </div>
+                </div>
+                <div class="p-4">
+                    <h3 class="font-bold text-white text-base mb-1">Gérer le stress</h3>
+                    <p class="text-gray-400 text-xs mb-2">Lucie Garnier | Formatrice</p>
+                    <div class="stars flex gap-0.5 mb-2" aria-label="Note : 4 étoiles sur 5">
+                        <i class="fa-solid fa-star text-amber-400 text-xs" aria-hidden="true"></i>
+                        <i class="fa-solid fa-star text-amber-400 text-xs" aria-hidden="true"></i>
+                        <i class="fa-solid fa-star text-amber-400 text-xs" aria-hidden="true"></i>
+                        <i class="fa-solid fa-star text-amber-400 text-xs" aria-hidden="true"></i>
+                        <i class="fa-regular fa-star text-amber-400 text-xs" aria-hidden="true"></i>
+                    </div>
+                    <p class="text-gray-400 text-xs leading-relaxed">Apprenez à rester serein face aux défis</p>
+                </div>
+            </div>
+
+            <div class="class1 bg-gray-900 rounded-2xl overflow-hidden border border-gray-800 hover:border-emerald-500/50 transition-all hover:shadow-xl hover:shadow-emerald-900/20 group">
+                <div class="img-wrapper relative">
+                    <img class="img w-full h-44 object-cover group-hover:scale-105 transition-transform duration-300" src="ressources/img-course.png" alt="Formation Travailler en équipe">
+                    <div class="price-badge absolute bottom-3 right-3 bg-gray-950/90 text-white text-xs font-bold px-3 py-1.5 rounded-full flex items-center gap-2 backdrop-blur-sm">
+                        15,99 € <span class="text-gray-500 line-through font-normal">60 €</span>
+                    </div>
+                </div>
+                <div class="p-4">
+                    <h3 class="font-bold text-white text-base mb-1">Travailler en équipe</h3>
+                    <p class="text-gray-400 text-xs mb-2">David Moreau | Expert</p>
+                    <div class="stars flex gap-0.5 mb-2" aria-label="Note : 5 étoiles sur 5">
+                        <i class="fa-solid fa-star text-amber-400 text-xs" aria-hidden="true"></i>
+                        <i class="fa-solid fa-star text-amber-400 text-xs" aria-hidden="true"></i>
+                        <i class="fa-solid fa-star text-amber-400 text-xs" aria-hidden="true"></i>
+                        <i class="fa-solid fa-star text-amber-400 text-xs" aria-hidden="true"></i>
+                        <i class="fa-solid fa-star text-amber-400 text-xs" aria-hidden="true"></i>
+                    </div>
+                    <p class="text-gray-400 text-xs leading-relaxed">Collaborez efficacement, même à distance</p>
+                </div>
+            </div>
+
+            <div class="class1 bg-gray-900 rounded-2xl overflow-hidden border border-gray-800 hover:border-emerald-500/50 transition-all hover:shadow-xl hover:shadow-emerald-900/20 group">
+                <div class="img-wrapper relative">
+                    <img class="img w-full h-44 object-cover group-hover:scale-105 transition-transform duration-300" src="ressources/img-course.png" alt="Formation Gérer son temps">
+                    <div class="price-badge absolute bottom-3 right-3 bg-gray-950/90 text-white text-xs font-bold px-3 py-1.5 rounded-full flex items-center gap-2 backdrop-blur-sm">
+                        15,99 € <span class="text-gray-500 line-through font-normal">60 €</span>
+                    </div>
+                </div>
+                <div class="p-4">
+                    <h3 class="font-bold text-white text-base mb-1">Gérer son temps</h3>
+                    <p class="text-gray-400 text-xs mb-2">Claire Dumas | Coach organisation</p>
+                    <div class="stars flex gap-0.5 mb-2" aria-label="Note : 4 étoiles sur 5">
+                        <i class="fa-solid fa-star text-amber-400 text-xs" aria-hidden="true"></i>
+                        <i class="fa-solid fa-star text-amber-400 text-xs" aria-hidden="true"></i>
+                        <i class="fa-solid fa-star text-amber-400 text-xs" aria-hidden="true"></i>
+                        <i class="fa-solid fa-star text-amber-400 text-xs" aria-hidden="true"></i>
+                        <i class="fa-regular fa-star text-amber-400 text-xs" aria-hidden="true"></i>
+                    </div>
+                    <p class="text-gray-400 text-xs leading-relaxed">Optimisez vos journées et gagnez en efficacité</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="text-center mt-10">
+            <button class="voirPlus px-8 py-3 rounded-full border border-emerald-500 text-emerald-400 text-sm font-semibold hover:bg-emerald-500 hover:text-white transition-all">Voir plus de formations</button>
+        </div>
+    </section>
+
+    <section class="carte1 py-16 px-6 md:px-16 bg-gray-900">
+        <h2 class="text-2xl font-bold text-white mb-10">Les formations récentes</h2>
+
+        <div class="firstcolumn grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            <div class="class1 bg-gray-800 rounded-2xl overflow-hidden border border-gray-700 hover:border-cyan-500/50 transition-all hover:shadow-xl hover:shadow-cyan-900/20 group">
+                <div class="img-wrapper relative">
+                    <img class="img w-full h-44 object-cover group-hover:scale-105 transition-transform duration-300" src="ressources/img-course.png" alt="Formation Mieux communiquer">
+                    <div class="price-badge absolute bottom-3 right-3 bg-gray-950/90 text-white text-xs font-bold px-3 py-1.5 rounded-full flex items-center gap-2 backdrop-blur-sm">
+                        15,99 € <span class="text-gray-500 line-through font-normal">60 €</span>
+                    </div>
+                </div>
+                <div class="p-4">
+                    <h3 class="font-bold text-white text-base mb-1">Mieux communiquer</h3>
+                    <p class="text-gray-400 text-xs mb-2">Julien Martel | Coach en comm.</p>
+                    <div class="stars flex gap-0.5 mb-2" aria-label="Note : 5 étoiles sur 5">
+                        <i class="fa-solid fa-star text-amber-400 text-xs" aria-hidden="true"></i>
+                        <i class="fa-solid fa-star text-amber-400 text-xs" aria-hidden="true"></i>
+                        <i class="fa-solid fa-star text-amber-400 text-xs" aria-hidden="true"></i>
+                        <i class="fa-solid fa-star text-amber-400 text-xs" aria-hidden="true"></i>
+                        <i class="fa-solid fa-star text-amber-400 text-xs" aria-hidden="true"></i>
+                    </div>
+                    <p class="text-gray-400 text-xs leading-relaxed">Améliorez vos échanges et votre impact relationnel</p>
+                </div>
+            </div>
+
+            <div class="class1 bg-gray-800 rounded-2xl overflow-hidden border border-gray-700 hover:border-cyan-500/50 transition-all hover:shadow-xl hover:shadow-cyan-900/20 group">
+                <div class="img-wrapper relative">
+                    <img class="img w-full h-44 object-cover group-hover:scale-105 transition-transform duration-300" src="ressources/img-course.png" alt="Formation Maîtriser ses émotions">
+                    <div class="price-badge absolute bottom-3 right-3 bg-gray-950/90 text-white text-xs font-bold px-3 py-1.5 rounded-full flex items-center gap-2 backdrop-blur-sm">
+                        15,99 € <span class="text-gray-500 line-through font-normal">60 €</span>
+                    </div>
+                </div>
+                <div class="p-4">
+                    <h3 class="font-bold text-white text-base mb-1">Maîtriser ses émotions</h3>
+                    <p class="text-gray-400 text-xs mb-2">Amel Benali | Psy. du travail</p>
+                    <div class="stars flex gap-0.5 mb-2" aria-label="Note : 5 étoiles sur 5">
+                        <i class="fa-solid fa-star text-amber-400 text-xs" aria-hidden="true"></i>
+                        <i class="fa-solid fa-star text-amber-400 text-xs" aria-hidden="true"></i>
+                        <i class="fa-solid fa-star text-amber-400 text-xs" aria-hidden="true"></i>
+                        <i class="fa-solid fa-star text-amber-400 text-xs" aria-hidden="true"></i>
+                        <i class="fa-solid fa-star text-amber-400 text-xs" aria-hidden="true"></i>
+                    </div>
+                    <p class="text-gray-400 text-xs leading-relaxed">Développez calme et intelligence émotionnelle</p>
+                </div>
+            </div>
+
+            <div class="class1 bg-gray-800 rounded-2xl overflow-hidden border border-gray-700 hover:border-cyan-500/50 transition-all hover:shadow-xl hover:shadow-cyan-900/20 group">
+                <div class="img-wrapper relative">
+                    <img class="img w-full h-44 object-cover group-hover:scale-105 transition-transform duration-300" src="ressources/img-course.png" alt="Formation Résoudre les problèmes">
+                    <div class="price-badge absolute bottom-3 right-3 bg-gray-950/90 text-white text-xs font-bold px-3 py-1.5 rounded-full flex items-center gap-2 backdrop-blur-sm">
+                        15,99 € <span class="text-gray-500 line-through font-normal">60 €</span>
+                    </div>
+                </div>
+                <div class="p-4">
+                    <h3 class="font-bold text-white text-base mb-1">Résoudre les problèmes</h3>
+                    <p class="text-gray-400 text-xs mb-2">Thomas Rivière | Expert</p>
+                    <div class="stars flex gap-0.5 mb-2" aria-label="Note : 4 étoiles sur 5">
+                        <i class="fa-solid fa-star text-amber-400 text-xs" aria-hidden="true"></i>
+                        <i class="fa-solid fa-star text-amber-400 text-xs" aria-hidden="true"></i>
+                        <i class="fa-solid fa-star text-amber-400 text-xs" aria-hidden="true"></i>
+                        <i class="fa-solid fa-star text-amber-400 text-xs" aria-hidden="true"></i>
+                        <i class="fa-regular fa-star text-amber-400 text-xs" aria-hidden="true"></i>
+                    </div>
+                    <p class="text-gray-400 text-xs leading-relaxed">Analysez, décidez et trouvez des solutions durables</p>
+                </div>
+            </div>
+
+            <div class="class1 bg-gray-800 rounded-2xl overflow-hidden border border-gray-700 hover:border-cyan-500/50 transition-all hover:shadow-xl hover:shadow-cyan-900/20 group">
+                <div class="img-wrapper relative">
+                    <img class="img w-full h-44 object-cover group-hover:scale-105 transition-transform duration-300" src="ressources/img-course.png" alt="Formation Leadership positif">
+                    <div class="price-badge absolute bottom-3 right-3 bg-gray-950/90 text-white text-xs font-bold px-3 py-1.5 rounded-full flex items-center gap-2 backdrop-blur-sm">
+                        15,99 € <span class="text-gray-500 line-through font-normal">60 €</span>
+                    </div>
+                </div>
+                <div class="p-4">
+                    <h3 class="font-bold text-white text-base mb-1">Leadership positif</h3>
+                    <p class="text-gray-400 text-xs mb-2">Marc Nguyen | Consultant</p>
+                    <div class="stars flex gap-0.5 mb-2" aria-label="Note : 4 étoiles sur 5">
+                        <i class="fa-solid fa-star text-amber-400 text-xs" aria-hidden="true"></i>
+                        <i class="fa-solid fa-star text-amber-400 text-xs" aria-hidden="true"></i>
+                        <i class="fa-solid fa-star text-amber-400 text-xs" aria-hidden="true"></i>
+                        <i class="fa-solid fa-star text-amber-400 text-xs" aria-hidden="true"></i>
+                        <i class="fa-regular fa-star text-amber-400 text-xs" aria-hidden="true"></i>
+                    </div>
+                    <p class="text-gray-400 text-xs leading-relaxed">Inspirez, motivez et fédérez votre équipe</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="text-center mt-10">
+            <button class="voirPlus1 px-8 py-3 rounded-full border border-cyan-500 text-cyan-400 text-sm font-semibold hover:bg-cyan-500 hover:text-white transition-all">Voir plus de formations</button>
+        </div>
+    </section>
+
+    <section class="AvisClients py-20 px-6 md:px-16 bg-gray-950 text-center">
+        <h2 class="text-3xl font-bold text-white mb-2">AVIS CLIENTS</h2>
+        <div class="w-16 h-1 bg-gradient-to-r from-emerald-500 to-cyan-500 rounded-full mx-auto mb-12"></div>
+
+        <div class="clients flex flex-col lg:flex-row justify-center gap-8 max-w-5xl mx-auto">
+            <div class="client-card bg-gray-900 rounded-2xl p-8 text-left border border-gray-800 flex-1 shadow-xl">
+                <img src="ressources/juliette.png" alt="Photo de Juliette" class="w-16 h-16 rounded-full object-cover mb-4 ring-2 ring-emerald-500">
+                <h3 class="font-bold text-white text-lg mb-2">Juliette</h3>
+                <div class="stars flex gap-1 mb-4" aria-label="Note : 5 étoiles sur 5">
+                    <i class="fa-solid fa-star text-amber-400 text-sm" aria-hidden="true"></i>
+                    <i class="fa-solid fa-star text-amber-400 text-sm" aria-hidden="true"></i>
+                    <i class="fa-solid fa-star text-amber-400 text-sm" aria-hidden="true"></i>
+                    <i class="fa-solid fa-star text-amber-400 text-sm" aria-hidden="true"></i>
+                    <i class="fa-solid fa-star text-amber-400 text-sm" aria-hidden="true"></i>
+                </div>
+                <p class="text-gray-400 text-sm leading-relaxed">J'ai trouvé le parcours très bien structuré : vidéos courtes, quizzes pertinents et projets pratiques qui m'ont permis d'appliquer immédiatement les notions. L'interface est claire et la progression est motivante — parfait pour se former en autonomie.</p>
+            </div>
+
+            <div class="client-card bg-gray-900 rounded-2xl p-8 text-left border border-gray-800 flex-1 shadow-xl">
+                <img src="ressources/camille.png" alt="Photo de Camille" class="w-16 h-16 rounded-full object-cover mb-4 ring-2 ring-cyan-500">
+                <h3 class="font-bold text-white text-lg mb-2">Camille</h3>
+                <div class="stars flex gap-1 mb-4" aria-label="Note : 5 étoiles sur 5">
+                    <i class="fa-solid fa-star text-amber-400 text-sm" aria-hidden="true"></i>
+                    <i class="fa-solid fa-star text-amber-400 text-sm" aria-hidden="true"></i>
+                    <i class="fa-solid fa-star text-amber-400 text-sm" aria-hidden="true"></i>
+                    <i class="fa-solid fa-star text-amber-400 text-sm" aria-hidden="true"></i>
+                    <i class="fa-solid fa-star text-amber-400 text-sm" aria-hidden="true"></i>
+                </div>
+                <p class="text-gray-400 text-sm leading-relaxed">Bon équilibre entre théorie et pratique. Les chapitres sont détaillés, et le support et les corrections automatiques ont vraiment aidé. Idéal pour démarrer et progresser rapidement.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="avantages py-20 px-6 md:px-16 bg-gray-900">
+        <div class="avantages-container flex flex-col lg:flex-row items-center gap-12 max-w-6xl mx-auto">
+            <div class="avantages-texte flex-1">
+                <h2 class="text-3xl font-bold text-white mb-8">LES AVANTAGES KLIVIO</h2>
+                <div class="ligne flex items-start gap-4 mb-5">
+                    <img src="ressources/arrow-up-right.png" alt="Icône progression" class="w-7 h-7 shrink-0 mt-0.5">
+                    <p class="text-gray-300 text-sm leading-relaxed">Suivi de sa progression</p>
+                </div>
+                <div class="ligne flex items-start gap-4 mb-5">
+                    <img src="ressources/edit-01.png" alt="Icône exercices" class="w-7 h-7 shrink-0 mt-0.5">
+                    <p class="text-gray-300 text-sm leading-relaxed">Exercices et QCM pour la mise en pratique</p>
+                </div>
+                <div class="ligne flex items-start gap-4 mb-5">
+                    <img src="ressources/download-02.png" alt="Icône téléchargement" class="w-7 h-7 shrink-0 mt-0.5">
+                    <p class="text-gray-300 text-sm leading-relaxed">Possibilité de télécharger / imprimer les formations</p>
+                </div>
+                <div class="ligne flex items-start gap-4 mb-5">
+                    <img src="ressources/star-02.png" alt="Icône qualité" class="w-7 h-7 shrink-0 mt-0.5">
+                    <p class="text-gray-300 text-sm leading-relaxed">Contenu qualitatif et vérifié</p>
+                </div>
+                <div class="ligne flex items-start gap-4 mb-5">
+                    <img src="ressources/clock-backward@2x.png" alt="Icône disponibilité" class="w-7 h-7 shrink-0 mt-0.5">
+                    <p class="text-gray-300 text-sm leading-relaxed">Suivi en autonomie, 24h/24, 7j/7</p>
+                </div>
+                <div class="ligne flex items-start gap-4 mb-5">
+                    <img src="ressources/annotation-typing.png" alt="Icône échanges" class="w-7 h-7 shrink-0 mt-0.5">
+                    <p class="text-gray-300 text-sm leading-relaxed">Espaces d'échanges pour poser ses questions</p>
+                </div>
+            </div>
+            <img class="avantages-img flex-1 max-w-lg w-full rounded-2xl shadow-2xl" src="ressources/avantages.png" alt="Illustration des avantages Klivio">
+        </div>
+    </section>
+
+    <section class="creez py-20 px-6 md:px-16 bg-gradient-to-br from-emerald-900/40 to-cyan-900/40 border-y border-emerald-800/30">
+        <div class="creez-container flex flex-col lg:flex-row items-center gap-12 max-w-6xl mx-auto">
+            <img class="creez-img flex-1 max-w-lg w-full rounded-2xl shadow-2xl" src="ressources/become-author.png" alt="Devenez formateur sur Klivio">
+
+            <div class="creez-texte flex-1">
+                <h2 class="text-3xl font-bold text-white mb-8">CRÉEZ VOS FORMATIONS AVEC KLIVIO</h2>
+
+                <div class="ligne flex items-start gap-4 mb-5">
+                    <img src="ressources/coin-hand.png" alt="Icône commission" class="w-7 h-7 shrink-0 mt-0.5">
+                    <p class="text-gray-300 text-sm leading-relaxed">Commission unique, au pourcentage sur les ventes</p>
+                </div>
+                <div class="ligne flex items-start gap-4 mb-5">
+                    <img src="ressources/Icon.png" alt="Icône mise en avant" class="w-7 h-7 shrink-0 mt-0.5">
+                    <p class="text-gray-300 text-sm leading-relaxed">Mise en avant sur la plateforme</p>
+                </div>
+                <div class="ligne flex items-start gap-4 mb-5">
+                    <img src="ressources/pencil-01.png" alt="Icône contrôle" class="w-7 h-7 shrink-0 mt-0.5">
+                    <p class="text-gray-300 text-sm leading-relaxed">Contrôle total sur le cours : contenu, prix</p>
+                </div>
+                <div class="ligne flex items-start gap-4 mb-5">
+                    <img src="ressources/settings.png" alt="Icône fonctionnalités" class="w-7 h-7 shrink-0 mt-0.5">
+                    <p class="text-gray-300 text-sm leading-relaxed">Fonctionnalités avancées : espace commentaires, possibilité de créer des QCM, exercices, vidéos, téléchargement en PDF, suivi des statistiques des ventes, gestion de codes promos, gestion de la facturation, etc</p>
+                </div>
+                <div class="ligne flex items-start gap-4 mb-5">
+                    <img src="ressources/user-profile-square.png" alt="Icône propriété" class="w-7 h-7 shrink-0 mt-0.5">
+                    <p class="text-gray-300 text-sm leading-relaxed">Le professeur reste 100% propriétaire de sa formation et conserve ses droits d'auteur</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="apropos">
+        <div class="apropos-container flex flex-col lg:flex-row">
+            <div class="apropos-left flex-1 bg-gray-950 py-20 px-10 lg:px-16">
+                <h2 class="text-3xl font-bold text-white mb-6">À PROPOS DE KLIVIO</h2>
+                <p class="text-gray-400 text-sm leading-relaxed mb-4">
+                    Chez Klivio, nous défendons des valeurs fondamentales qui définissent notre
+                    approche éducative. Nous nous engageons à assurer une rémunération équitable
+                    pour les créateurs de contenu, reconnaissant la qualité de leur travail.
+                </p>
+                <p class="text-gray-400 text-sm leading-relaxed">
+                    Favorisant l'autonomie d'apprentissage, notre plateforme offre la flexibilité
+                    nécessaire pour explorer divers sujets. La transparence est au cœur de notre
+                    démarche, garantissant une clarté totale sur les formations que les instructeurs
+                    proposent. Ensemble, ces valeurs forment le socle d'une éducation enrichissante
+                    et équitable, guidant notre mission d'offrir des opportunités d'apprentissage
+                    de qualité.
+                </p>
+            </div>
+            <div class="apropos-right flex-1 bg-gray-900 flex items-center justify-center py-20 px-10">
+                <img src="ressources/logo.png" alt="Logo Klivio" class="w-64 opacity-80">
+            </div>
+        </div>
+    </section>
+
+    <section class="contact py-20 px-6 bg-gray-950 text-center">
+        <h2 class="text-3xl font-bold text-white mb-3">NOUS CONTACTER</h2>
+        <div class="w-16 h-1 bg-gradient-to-r from-emerald-500 to-cyan-500 rounded-full mx-auto mb-16"></div>
+
+        <form class="contact-form max-w-3xl mx-auto text-left" action="#" method="post">
+            <div class="contact-row flex flex-col sm:flex-row gap-5 mb-5">
+                <div class="contact-field flex-1">
+                    <label for="nom" class="sr-only">Nom</label>
+                    <input type="text" id="nom" name="nom" placeholder="Nom" required
+                        class="w-full h-12 px-5 rounded-xl bg-gray-900 border border-gray-700 text-white placeholder-gray-500 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:border-transparent transition">
+                </div>
+                <div class="contact-field flex-1">
+                    <label for="email" class="sr-only">Email</label>
+                    <input type="email" id="email" name="email" placeholder="Email" required
+                        class="w-full h-12 px-5 rounded-xl bg-gray-900 border border-gray-700 text-white placeholder-gray-500 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:border-transparent transition">
+                </div>
+            </div>
+
+            <label for="message" class="sr-only">Votre message</label>
+            <textarea id="message" name="message" placeholder="Votre message" required
+                class="w-full h-48 px-5 py-4 rounded-xl bg-gray-900 border border-gray-700 text-white placeholder-gray-500 text-sm mb-6 focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:border-transparent transition resize-none"></textarea>
+
+            <div class="text-center">
+                <button type="submit"
+                    class="px-12 py-3 rounded-full bg-gradient-to-r from-emerald-500 to-cyan-500 text-white font-semibold text-sm hover:from-emerald-400 hover:to-cyan-400 transition-all shadow-lg hover:shadow-emerald-500/25">
+                    Envoyer
+                </button>
+            </div>
+        </form>
+    </section>
+
+</main>
+
+<footer class="footer bg-gray-900 border-t border-gray-800">
+    <div class="footer-top max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-start md:items-center gap-10 px-8 py-14 border-b border-gray-800">
+        <div class="footer-logo">
+            <img src="ressources/logo.png" alt="Logo Klivio" class="w-36">
+        </div>
+
+        <div class="footer-links flex flex-col gap-2">
+            <h4 class="text-sm font-semibold text-white mb-2">Mentions légales</h4>
+            <p class="text-gray-500 text-xs hover:text-emerald-400 cursor-pointer transition">CGU</p>
+            <p class="text-gray-500 text-xs hover:text-emerald-400 cursor-pointer transition">CGV</p>
+            <p class="text-gray-500 text-xs hover:text-emerald-400 cursor-pointer transition">FAQ</p>
+            <p class="text-gray-500 text-xs hover:text-emerald-400 cursor-pointer transition">Contact</p>
+        </div>
+
+        <div class="footer-contact flex flex-col gap-2">
+            <h4 class="text-sm font-semibold text-white mb-2">Coordonnées</h4>
+            <p class="text-gray-500 text-xs">1 place République, 75003 Paris</p>
+            <p class="text-gray-500 text-xs">01.02.03.04.05</p>
+            <p class="text-gray-500 text-xs">contact@klivio.fr</p>
+        </div>
+
+        <div class="footer-buttons flex flex-col gap-3">
+            <button class="Connexion px-6 py-2.5 rounded-lg bg-gray-800 text-gray-200 text-sm font-medium border border-gray-700 hover:bg-gray-700 transition">Connexion</button>
+            <button class="inscription px-6 py-2.5 rounded-lg text-sm font-semibold bg-gradient-to-r from-emerald-500 to-cyan-500 text-white hover:from-emerald-400 hover:to-cyan-400 transition shadow-lg">Inscription</button>
+        </div>
+    </div>
+
+    <div class="footer-bottom max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-4 px-8 py-6">
+        <p class="text-gray-600 text-xs">© Klivio - 2025</p>
+
+        <div class="footer-socials flex items-center gap-4">
+            <span class="text-gray-600 text-xs">Suivez-nous</span>
+            <a href="#" aria-label="Facebook" class="w-8 h-8 rounded-full bg-gray-800 flex items-center justify-center text-gray-400 hover:text-emerald-400 hover:bg-gray-700 transition">
+                <i class="fa-brands fa-facebook-f text-xs" aria-hidden="true"></i>
+            </a>
+            <a href="#" aria-label="Twitter / X" class="w-8 h-8 rounded-full bg-gray-800 flex items-center justify-center text-gray-400 hover:text-emerald-400 hover:bg-gray-700 transition">
+                <i class="fa-brands fa-x-twitter text-xs" aria-hidden="true"></i>
+            </a>
+            <a href="#" aria-label="Instagram" class="w-8 h-8 rounded-full bg-gray-800 flex items-center justify-center text-gray-400 hover:text-emerald-400 hover:bg-gray-700 transition">
+                <i class="fa-brands fa-instagram text-xs" aria-hidden="true"></i>
+            </a>
+            <a href="#" aria-label="LinkedIn" class="w-8 h-8 rounded-full bg-gray-800 flex items-center justify-center text-gray-400 hover:text-emerald-400 hover:bg-gray-700 transition">
+                <i class="fa-brands fa-linkedin-in text-xs" aria-hidden="true"></i>
+            </a>
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>

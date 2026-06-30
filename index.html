@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Klivio — Choisir la version</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: "Montserrat", sans-serif;
+            background: #0f172a;
+            color: white;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 48px;
+            padding: 40px 20px;
+        }
+        h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.05em; }
+        h1 span { background: linear-gradient(90deg, #10b981, #06b6d4); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .cards { display: flex; gap: 24px; flex-wrap: wrap; justify-content: center; }
+        .card {
+            background: #1e293b;
+            border: 1px solid #334155;
+            border-radius: 16px;
+            padding: 36px 40px;
+            text-align: center;
+            text-decoration: none;
+            color: white;
+            width: 260px;
+            transition: border-color 0.2s, transform 0.2s;
+        }
+        .card:hover { border-color: #10b981; transform: translateY(-4px); }
+        .card .tag {
+            display: inline-block;
+            font-size: 11px;
+            font-weight: 600;
+            padding: 4px 12px;
+            border-radius: 20px;
+            margin-bottom: 16px;
+        }
+        .card.v1 .tag { background: #1d4ed8; }
+        .card.v2 .tag { background: #065f46; }
+        .card h2 { font-size: 1.1rem; font-weight: 700; margin-bottom: 8px; }
+        .card p { font-size: 0.8rem; color: #94a3b8; line-height: 1.5; }
+        footer { font-size: 0.75rem; color: #475569; }
+    </style>
+</head>
+<body>
+    <h1>KLIVIO — <span>Intégration Web</span></h1>
+
+    <div class="cards">
+        <a href="html-css/" class="card v1">
+            <div class="tag">Phase 1</div>
+            <h2>HTML / CSS</h2>
+            <p>Intégration fidèle à la maquette avec CSS pur, Flexbox et Grid.</p>
+        </a>
+        <a href="tailwind/" class="card v2">
+            <div class="tag">Phase 2</div>
+            <h2>Tailwind CSS</h2>
+            <p>Redesign dark mode complet avec Tailwind CSS v4.</p>
+        </a>
+    </div>
+
+    <footer>Projet Epitech — Intégration Web via une maquette</footer>
+</body>
+</html>
